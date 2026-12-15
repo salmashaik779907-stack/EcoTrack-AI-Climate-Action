@@ -6,6 +6,8 @@
 **Live Demo:** https://ecotrack-ai-climate-action-jgcebbevn9vnxsubznmhl9.streamlit.app/
 
 **GitHub Repository:** https://github.com/salmashaik779907-stack/EcoTrack-AI-Climate-Action
+**Live Video:**https://drive.google.com/file/d/15-aPok1U06Vis1Rv548NJ6OJ52oGuNkR/view?usp=sharing
+
 
 Try the live EcoTrack AI dashboard to explore inventory monitoring, risk analysis, smart recommendations, and what-if simulation.
 
